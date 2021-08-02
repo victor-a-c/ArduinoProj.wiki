@@ -1,1 +1,1 @@
-![]([image](https://user-images.githubusercontent.com/37463626/127794571-d0798837-fa2e-48fe-a09e-e730a96cc7a3.png))
+![Light Monitoring circuit simulation](![image](https://user-images.githubusercontent.com/37463626/127795281-787a4d76-b4b6-4f84-b2f7-311c283a1813.png))![]([image](https://user-images.githubusercontent.com/37463626/127794571-d0798837-fa2e-48fe-a09e-e730a96cc7a3.png))
